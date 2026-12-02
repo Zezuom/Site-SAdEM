@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="favicon.ico" rel="icon" sizes="any"/>
+<link href="img/logo-sadem.png" rel="apple-touch-icon"/>
+<link href="css/estilo.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="cabecalho">
+<div class="container cabecalho-conteudo">
+<a aria-label="Página inicial da SAdEM" class="marca" href="index.html">
+<img alt="Logotipo da SAdEM" src="img/logo-sadem.png"/>
+<div>
+<strong>SAdEM</strong>
+<span>Secretaria Acadêmica da Engenharia Mecatrônica</span>
+</div>
+</a>
+<button aria-controls="menuPrincipal" aria-expanded="false" class="botao-menu" id="botaoMenu" type="button">Menu</button>
+<nav aria-label="Menu principal" class="menu" id="menuPrincipal">
+<a href="index.html">Início</a><a href="usp.html">USP</a><a href="nucleos.html">SAdEM</a><a href="alumni.html">Rede Alumni</a><a href="iniciacoes-cientificas.html" class="ativo">Iniciações Científicas</a><a href="contato.html">Contato</a>
+</nav>
+</div>
+</header>
+<main>
+<section class="pagina-interna pagina-gradiente">
+  <div class="container">
+    <span class="rotulo">Pesquisa acadêmica</span>
+    <h1>Iniciações Científicas</h1>
+    <p>Se a ideia é entrar em pesquisa sem enrolação, esta página serve como ponto de partida. Aqui ficam o básico sobre IC, bolsas, como começar, laboratórios e editais.</p>
+  </div>
+</section>
+
+<section class="container secao secao-menor">
+  <div class="abas-nucleos" role="tablist" aria-label="Subabas de Iniciações Científicas">
+    <button class="aba-nucleo ativa" type="button" data-icaba="ic-bolsas" id="tab-ic-bolsas" role="tab" aria-controls="painel-ic-bolsas" aria-selected="true">O que é IC e bolsas</button>
+    <button class="aba-nucleo" type="button" data-icaba="como-comecar" id="tab-como-comecar" role="tab" aria-controls="painel-como-comecar" aria-selected="false">Como começar</button>
+    <button class="aba-nucleo" type="button" data-icaba="laboratorios" id="tab-laboratorios" role="tab" aria-controls="painel-laboratorios" aria-selected="false">Laboratórios na USP</button>
+    <button class="aba-nucleo" type="button" data-icaba="editais" id="tab-editais" role="tab" aria-controls="painel-editais" aria-selected="false">Editais</button>
+  </div>
+</section>
+
+<div class="subaba-painel ativo" data-icpainel="ic-bolsas" id="painel-ic-bolsas" role="tabpanel" aria-labelledby="tab-ic-bolsas">
+  <section class="container secao secao-menor">
+    <div class="titulo-secao">
+      <span class="rotulo-card">IC na prática</span>
+      <h2>O que é IC e bolsas</h2>
+      <p>IC é o jeito da graduação entrar na pesquisa de verdade. Você trabalha com um tema, tem orientação de um docente e aprende a sair da teoria para mexer com problema real, dado, experimento ou protótipo.</p>
+    </div>
+
+    <div class="grade-tres">
+      <article class="card-lista">
+        <span class="etiqueta">IC</span>
+        <h3>O que é</h3>
+        <p>É um projeto de pesquisa feito durante a graduação. Pode ser com bolsa ou sem bolsa, dependendo da oportunidade e do plano com o orientador.</p>
+      </article>
+      <article class="card-lista">
+        <span class="etiqueta">Bolsa</span>
+        <h3>Como funciona</h3>
+        <p>A bolsa ajuda no custeio do projeto e costuma vir de editais internos ou externos. O foco continua sendo aprender a pesquisar e entregar resultado.</p>
+      </article>
+      <article class="card-lista">
+        <span class="etiqueta">Dica rápida</span>
+        <h3>O que vale observar</h3>
+        <p>Olhe se o tema combina com o que você quer estudar, se o laboratório tem rotina parecida com a sua e se o tempo pedido cabe na sua grade.</p>
+      </article>
+    </div>
+  </section>
+</div>
+
+<div class="subaba-painel" data-icpainel="como-comecar" id="painel-como-comecar" role="tabpanel" aria-labelledby="tab-como-comecar" hidden>
+  <section class="container secao secao-menor">
+    <div class="titulo-secao">
+      <span class="rotulo-card">Primeiros passos</span>
+      <h2>Como começar</h2>
+      <p>Ninguém começa pesquisa sabendo tudo. O caminho costuma ser mais simples quando você vai por partes e fala direto com quem já está na área.</p>
+    </div>
+
+    <ol class="passos">
+      <li>Escolha uma área que realmente te chama atenção dentro da Mecatrônica.</li>
+      <li>Procure docentes, grupos e laboratórios que trabalham com esse tema.</li>
+      <li>Leia um pouco sobre a linha de pesquisa antes de mandar mensagem.</li>
+      <li>Escreva um e-mail curto, mostrando interesse e disponibilidade.</li>
+      <li>Veja se existe edital aberto ou se a IC começa primeiro como projeto sem bolsa.</li>
+      <li>Combine com o orientador como o trabalho vai ser acompanhado.</li>
+    </ol>
+  </section>
+</div>
+
+<div class="subaba-painel" data-icpainel="laboratorios" id="painel-laboratorios" role="tabpanel" aria-labelledby="tab-laboratorios" hidden>
+  <section class="container secao secao-menor">
+    <div class="titulo-secao">
+      <span class="rotulo-card">USP São Carlos</span>
+      <h2>Laboratórios de pesquisa na USP</h2>
+      <p>Na USP São Carlos, a pesquisa fica espalhada entre unidades e departamentos. Para Mecatrônica, o mais comum é encontrar laboratórios ligados à EESC, ao ICMC, ao IFSC, ao IQSC e a outras estruturas do campus.</p>
+    </div>
+
+    <div class="grade-quatro">
+      <article class="bloco">
+        <h3>EESC</h3>
+        <p>Laboratórios e grupos ligados a mecânica, automação, controle, eletrônica, materiais, manufatura e projetos de engenharia.</p>
+      </article>
+      <article class="bloco">
+        <h3>ICMC</h3>
+        <p>Espaço para computação, ciência de dados, algoritmos, visão computacional, software e temas que conversam com sistemas mecatrônicos.</p>
+      </article>
+      <article class="bloco">
+        <h3>IFSC</h3>
+        <p>Pesquisas em física aplicada, óptica, instrumentação e áreas que podem aparecer em projetos mais experimentais ou sensoriais.</p>
+      </article>
+      <article class="bloco">
+        <h3>IQSC</h3>
+        <p>Temas de química, materiais e caracterização que podem aparecer em projetos ligados a materiais, superfície e fabricação.</p>
+      </article>
+    </div>
+
+    <div class="lista-cards espacamento-topo">
+      <article class="card-lista destaque-secao">
+        <span class="etiqueta">Como achar um laboratório</span>
+        <h3>Onde procurar</h3>
+        <p>Normalmente vale olhar a página do departamento, a lista de docentes e o que cada grupo publica em projetos, publicações e editais. A partir daí fica mais fácil descobrir com quem falar.</p>
+      </article>
+    </div>
+  </section>
+</div>
+
+<div class="subaba-painel" data-icpainel="editais" id="painel-editais" role="tabpanel" aria-labelledby="tab-editais" hidden>
+  <section class="container secao secao-menor">
+    <div class="titulo-secao">
+      <span class="rotulo-card">Oportunidades</span>
+      <h2>Editais</h2>
+      <p>Os editais são a parte onde aparecem as chamadas de bolsa, prazos e documentos. Vale checar sempre a página da EESC, dos departamentos e dos grupos de pesquisa.</p>
+    </div>
+
+    <div class="grade-tres">
+      <article class="card-destaque">
+        <span class="etiqueta">Onde olhar</span>
+        <h3>EESC e departamentos</h3>
+        <p>As páginas institucionais costumam publicar chamadas, listas de laboratórios e avisos de orientação. É o lugar mais direto para começar.</p>
+      </article>
+      <article class="card-destaque">
+        <span class="etiqueta">Prazo</span>
+        <h3>Fique de olho</h3>
+        <p>Bolsa, documento e inscrição costumam ter prazo curto. Se aparecer algo legal, não deixa para conferir só depois.</p>
+      </article>
+      <article class="card-destaque">
+        <span class="etiqueta">O que preparar</span>
+        <h3>Antes de se inscrever</h3>
+        <p>Tenha histórico, interesse de pesquisa, horário disponível e uma ideia clara do tema. Isso facilita muito a conversa com o orientador.</p>
+      </article>
+    </div>
+  </section>
+</div>
+</main>
+<footer class="rodape">
+<div class="container rodape-conteudo">
+<div class="rodape-marca">
+<img alt="Logotipo da SAdEM" class="logo-rodape" src="img/logo-sadem.png"/>
+<div>
+<strong>Secretaria Acadêmica da Engenharia Mecatrônica</strong>
+<p>Entidade estudantil vinculada à comunidade da Engenharia Mecatrônica da EESC-USP.</p>
+</div>
+</div>
+<div class="rodape-contatos">
+<p><a href="mailto:sadem@eesc.usp.br">sadem@eesc.usp.br</a></p>
+<p><a href="https://www.instagram.com/patosadem/" rel="noopener" target="_blank">@patosadem</a></p>
+<p><a href="https://eesc.usp.br/" rel="noopener" target="_blank">EESC-USP</a></p>
+</div>
+</div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

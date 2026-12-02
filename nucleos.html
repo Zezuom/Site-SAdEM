@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="favicon.ico" rel="icon" sizes="any"/>
+<link href="img/logo-sadem.png" rel="apple-touch-icon"/>
+<link href="css/estilo.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="cabecalho">
+<div class="container cabecalho-conteudo">
+<a aria-label="Página inicial da SAdEM" class="marca" href="index.html">
+<img alt="Logotipo da SAdEM" src="img/logo-sadem.png"/>
+<div>
+<strong>SAdEM</strong>
+<span>Secretaria Acadêmica da Engenharia Mecatrônica</span>
+</div>
+</a>
+<button aria-controls="menuPrincipal" aria-expanded="false" class="botao-menu" id="botaoMenu" type="button">Menu</button>
+<nav aria-label="Menu principal" class="menu" id="menuPrincipal">
+<a href="index.html">Início</a><a href="usp.html">USP</a><a href="nucleos.html" class="ativo">SAdEM</a><a href="alumni.html">Rede Alumni</a><a href="iniciacoes-cientificas.html">Iniciações Científicas</a><a href="contato.html">Contato</a>
+</nav>
+</div>
+</header>
+<main>
+<section class="pagina-interna pagina-gradiente">
+<div class="container">
+<span class="rotulo">Organização interna</span>
+<h1>SAdEM</h1>
+<p>Esta página reúne os núcleos, os coordenadores e os eventos da SAdEM. As abas abaixo organizam tudo de um jeito rápido de navegar.</p>
+</div>
+</section>
+
+<section class="container secao secao-menor">
+<div class="abas-nucleos" role="tablist" aria-label="Subabas da página SAdEM">
+  <button class="aba-nucleo ativa" type="button" data-subaba="nucleos" id="tab-nucleos" role="tab" aria-controls="painel-nucleos" aria-selected="true">Núcleos</button>
+  <button class="aba-nucleo" type="button" data-subaba="coordenadores" id="tab-coordenadores" role="tab" aria-controls="painel-coordenadores" aria-selected="false">Coordenadores</button>
+  <button class="aba-nucleo" type="button" data-subaba="eventos" id="tab-eventos" role="tab" aria-controls="painel-eventos" aria-selected="false">Eventos</button>
+</div>
+</section>
+
+<div class="subaba-painel ativo" data-painel="nucleos" id="painel-nucleos" role="tabpanel" aria-labelledby="tab-nucleos">
+  <section class="container secao secao-menor">
+<div class="titulo-secao">
+      <span class="rotulo-card">Núcleos</span>
+      <h2>Frentes da SAdEM</h2>
+      <p>Esses são os núcleos que tocam as atividades do dia a dia da secretaria. Cada um cuida de uma parte diferente da vida na Mecatrônica.</p>
+    </div>
+
+    <div class="resumos-nucleos" aria-label="Resumo dos núcleos">
+      <article class="resumo-nucleo ativo" data-resumo="quack">
+        <div><span class="resumo-categoria">Acadêmico</span><h3>Quack</h3><p>Acompanha a qualidade do curso e o bom andamento da graduação por meio de feedbacks, diálogo com docentes e eventos acadêmicos.</p></div>
+        <button class="botao botao-resumo" data-expandir="quack" type="button" aria-expanded="false">Saiba mais</button>
+      </article>
+      <article class="resumo-nucleo" data-resumo="educk">
+        <div><span class="resumo-categoria">Formação</span><h3>Educk</h3><p>Difunde conhecimento na Mecatrônica com minicursos, visitas técnicas, aulões e outras atividades formativas.</p></div>
+        <button class="botao botao-resumo" data-expandir="educk" type="button" aria-expanded="false">Saiba mais</button>
+      </article>
+      <article class="resumo-nucleo" data-resumo="mkado">
+        <div><span class="resumo-categoria">Produtos</span><h3>MKado</h3><p>Cuida da idealização e da venda dos produtos do curso, como kits, camisetas e itens representativos da Mecatrônica.</p></div>
+        <button class="botao botao-resumo" data-expandir="mkado" type="button" aria-expanded="false">Saiba mais</button>
+      </article>
+      <article class="resumo-nucleo" data-resumo="eventos">
+        <div><span class="resumo-categoria">Integração</span><h3>Eventos</h3><p>Promove a integração dos estudantes com atividades de convivência e ações que deixam a graduação mais leve.</p></div>
+        <button class="botao botao-resumo" data-expandir="eventos" type="button" aria-expanded="false">Saiba mais</button>
+      </article>
+      <article class="resumo-nucleo" data-resumo="esportes">
+        <div><span class="resumo-categoria">Integração</span><h3>Esportes</h3><p>Integra os alunos por meio de práticas esportivas, campeonatos, eventos e e-sports.</p></div>
+        <button class="botao botao-resumo" data-expandir="esportes" type="button" aria-expanded="false">Saiba mais</button>
+      </article>
+      <article class="resumo-nucleo" data-resumo="mkting">
+        <div><span class="resumo-categoria">Comunicação</span><h3>MKting</h3><p>Produz artes, peças de divulgação e registros visuais das ações da SAdEM.</p></div>
+        <button class="botao botao-resumo" data-expandir="mkting" type="button" aria-expanded="false">Saiba mais</button>
+      </article>
+      <article class="resumo-nucleo" data-resumo="social">
+        <div><span class="resumo-categoria">Extensão</span><h3>Social</h3><p>Organiza campanhas e eventos com impacto positivo dentro e fora da universidade.</p></div>
+        <button class="botao botao-resumo" data-expandir="social" type="button" aria-expanded="false">Saiba mais</button>
+      </article>
+      <article class="resumo-nucleo" data-resumo="mkultural">
+        <div><span class="resumo-categoria">Integração</span><h3>MKultural</h3><p>Promove integração por meio de manifestações culturais, artísticas, grupos de discussão e eventos temáticos.</p></div>
+        <button class="botao botao-resumo" data-expandir="mkultural" type="button" aria-expanded="false">Saiba mais</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="container secao secao-menor" id="secaoDetalhesNucleos" hidden>
+    <div class="detalhes-nucleos">
+      <article class="detalhe-nucleo ativo" data-detalhe="quack" id="detalhe-quack">
+        <div class="detalhe-topo">
+          <div><span class="etiqueta">Acadêmico</span><h3>Quack</h3><p class="detalhe-linha-fina">Qualidade do curso, feedbacks, fóruns acadêmicos e diálogo constante com a comunidade da Mecatrônica.</p></div>
+          <button class="seta-proximo-nucleo" type="button" data-proximo="educk" aria-label="Ir para o próximo núcleo" aria-expanded="false">Próximo núcleo →</button>
+        </div>
+        <div class="detalhe-corpo">
+          <div class="galeria-detalhe"><div class="imagem-detalhe-principal"><img src="img/nucleos/quack.jpg" alt="Imagem do núcleo Quack"></div></div>
+          <div class="informacoes-detalhe">
+            <div class="caixa-informativa">
+              <h4>Descrição detalhada</h4>
+              <p>O Quack acompanha a qualidade do curso e o andamento da graduação. A frente trabalha com feedbacks, diálogo com docentes, escuta dos alunos, debates acadêmicos e contato com ex-alunos para manter o curso alinhado com a realidade de quem está nele.</p>
+            </div>
+            <div class="caixa-informativa">
+              <h4>Frente de atuação</h4>
+              <ul>
+                <li>Feedbacks discentes e levantamento de demandas</li>
+                <li>Fóruns acadêmicos e mesas redondas</li>
+                <li>Comunicação com docentes e coordenação</li>
+                <li>Articulação com ex-alunos</li>
+              </ul>
+            </div>
+            <div class="caixa-informativa">
+              <h4>Gestores atuais</h4>
+              <p class="coordenador-responsavel">Adunas e Moderado</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="detalhe-nucleo" data-detalhe="educk" id="detalhe-educk" hidden>
+        <div class="detalhe-topo">
+          <div><span class="etiqueta">Formação</span><h3>Educk</h3><p class="detalhe-linha-fina">Minicursos, visitas técnicas e atividades que difundem conhecimento entre os alunos.</p></div>
+          <button class="seta-proximo-nucleo" type="button" data-proximo="mkado" aria-label="Ir para o próximo núcleo" aria-expanded="false">Próximo núcleo →</button>
+        </div>
+        <div class="detalhe-corpo">
+          <div class="galeria-detalhe"><div class="imagem-detalhe-principal"><img src="img/nucleos/educk.jpg" alt="Imagem do núcleo Educk"></div></div>
+          <div class="informacoes-detalhe">
+            <div class="caixa-informativa">
+              <h4>Descrição detalhada</h4>
+              <p>O Educk espalha conhecimento pela Mecatrônica com minicursos, visitas técnicas, aulas de apoio e iniciativas para aproximar os alunos de novas ferramentas e ambientes de engenharia.</p>
+            </div>
+            <div class="caixa-informativa">
+              <h4>Frente de atuação</h4>
+              <ul>
+                <li>Minicursos e aulões</li>
+                <li>Visitas técnicas</li>
+                <li>Contato com instituições e empresas</li>
+                <li>Desenvolvimento de comunicação e soft skills</li>
+              </ul>
+            </div>
+            <div class="caixa-informativa">
+              <h4>Gestores atuais</h4>
+              <p class="coordenador-responsavel">Vespa e Mari</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="detalhe-nucleo" data-detalhe="mkado" id="detalhe-mkado" hidden>
+        <div class="detalhe-topo">
+          <div><span class="etiqueta">Produtos</span><h3>MKado</h3><p class="detalhe-linha-fina">Planejamento e comercialização dos produtos do curso.</p></div>
+          <button class="seta-proximo-nucleo" type="button" data-proximo="eventos" aria-label="Ir para o próximo núcleo" aria-expanded="false">Próximo núcleo →</button>
+        </div>
+        <div class="detalhe-corpo">
+          <div class="galeria-detalhe"><div class="imagem-detalhe-principal"><img src="img/nucleos/mkado.jpg" alt="Imagem do núcleo MKado"></div></div>
+          <div class="informacoes-detalhe">
+            <div class="caixa-informativa">
+              <h4>Descrição detalhada</h4>
+              <p>O MKado organiza a idealização e a venda dos produtos da SAdEM. A equipe pensa nos itens do curso, conversa com fornecedores e cuida para que os produtos cheguem a quem quer apoiar a secretaria ou o curso.</p>
+            </div>
+            <div class="caixa-informativa">
+              <h4>Frente de atuação</h4>
+              <ul>
+                <li>Concepção de produtos</li>
+                <li>Campanhas de venda</li>
+                <li>Relacionamento com fornecedores</li>
+                <li>Gestão de kits, camisetas e itens temáticos</li>
+              </ul>
+            </div>
+            <div class="caixa-informativa">
+              <h4>Gestores atuais</h4>
+              <p class="coordenador-responsavel">Laureano</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="detalhe-nucleo" data-detalhe="eventos" id="detalhe-eventos" hidden>
+        <div class="detalhe-topo">
+          <div><span class="etiqueta">Integração</span><h3>Eventos</h3><p class="detalhe-linha-fina">Integração estudantil por meio de convivência, recepção e atividades coletivas.</p></div>
+          <button class="seta-proximo-nucleo" type="button" data-proximo="esportes" aria-label="Ir para o próximo núcleo" aria-expanded="false">Próximo núcleo →</button>
+        </div>
+        <div class="detalhe-corpo">
+          <div class="galeria-detalhe"><div class="imagem-detalhe-principal"><img src="img/nucleos/eventos.jpg" alt="Imagem do núcleo Eventos"></div></div>
+          <div class="informacoes-detalhe">
+            <div class="caixa-informativa">
+              <h4>Descrição detalhada</h4>
+              <p>O núcleo Eventos organiza recepções, encontros e ações que ajudam as turmas a se conhecerem melhor. A ideia é simples: fazer a graduação ficar mais leve e menos solitária.</p>
+            </div>
+            <div class="caixa-informativa">
+              <h4>Frente de atuação</h4>
+              <ul>
+                <li>Recepção e integração</li>
+                <li>Encontros e confraternizações</li>
+                <li>Apoio a ações coletivas da secretaria</li>
+                <li>Planejamento de experiências estudantis</li>
+              </ul>
+            </div>
+            <div class="caixa-informativa">
+              <h4>Gestores atuais</h4>
+              <p class="coordenador-responsavel">Garçom, Quebra e Patolino</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="detalhe-nucleo" data-detalhe="esportes" id="detalhe-esportes" hidden>
+        <div class="detalhe-topo">
+          <div><span class="etiqueta">Integração</span><h3>Esportes</h3><p class="detalhe-linha-fina">Integração por esportes convencionais e e-sports.</p></div>
+          <button class="seta-proximo-nucleo" type="button" data-proximo="mkting" aria-label="Ir para o próximo núcleo" aria-expanded="false">Próximo núcleo →</button>
+        </div>
+        <div class="detalhe-corpo">
+          <div class="galeria-detalhe"><div class="imagem-detalhe-principal"><img src="img/nucleos/esportes.jpg" alt="Imagem do núcleo Esportes"></div></div>
+          <div class="informacoes-detalhe">
+            <div class="caixa-informativa">
+              <h4>Descrição detalhada</h4>
+              <p>O núcleo Esportes organiza atividades esportivas, campeonatos e e-sports para juntar gente, criar rotina em grupo e deixar a vida na Mecatrônica mais leve.</p>
+            </div>
+            <div class="caixa-informativa">
+              <h4>Frente de atuação</h4>
+              <ul>
+                <li>Torneios internos</li>
+                <li>Eventos esportivos e recreativos</li>
+                <li>Competições e e-sports</li>
+                <li>Integração estudantil por meio do esporte</li>
+              </ul>
+            </div>
+            <div class="caixa-informativa">
+              <h4>Gestores atuais</h4>
+              <p class="coordenador-responsavel">Davizão e PS</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="detalhe-nucleo" data-detalhe="mkting" id="detalhe-mkting" hidden>
+        <div class="detalhe-topo">
+          <div><span class="etiqueta">Comunicação</span><h3>MKting</h3><p class="detalhe-linha-fina">Artes, divulgação e registro visual das ações da SAdEM.</p></div>
+          <button class="seta-proximo-nucleo" type="button" data-proximo="social" aria-label="Ir para o próximo núcleo" aria-expanded="false">Próximo núcleo →</button>
+        </div>
+        <div class="detalhe-corpo">
+          <div class="galeria-detalhe"><div class="imagem-detalhe-principal"><img src="img/nucleos/mkting.jpg" alt="Imagem do núcleo MKting"></div></div>
+          <div class="informacoes-detalhe">
+            <div class="caixa-informativa">
+              <h4>Descrição detalhada</h4>
+              <p>O MKting cria artes, cuida das divulgações e registra os momentos da secretaria. É a parte que faz a SAdEM aparecer nas redes com mais organização e identidade.</p>
+            </div>
+            <div class="caixa-informativa">
+              <h4>Frente de atuação</h4>
+              <ul>
+                <li>Artes para divulgação</li>
+                <li>Fotografia e cobertura de eventos</li>
+                <li>Apoio às redes sociais</li>
+                <li>Padronização visual de materiais</li>
+              </ul>
+            </div>
+            <div class="caixa-informativa">
+              <h4>Gestores atuais</h4>
+              <p class="coordenador-responsavel">Sans e Coreano</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="detalhe-nucleo" data-detalhe="social" id="detalhe-social" hidden>
+        <div class="detalhe-topo">
+          <div><span class="etiqueta">Extensão</span><h3>Social</h3><p class="detalhe-linha-fina">Campanhas, arrecadações e ações com impacto positivo na sociedade.</p></div>
+          <button class="seta-proximo-nucleo" type="button" data-proximo="mkultural" aria-label="Ir para o próximo núcleo" aria-expanded="false">Próximo núcleo →</button>
+        </div>
+        <div class="detalhe-corpo">
+          <div class="galeria-detalhe"><div class="imagem-detalhe-principal"><img src="img/nucleos/social.jpg" alt="Imagem do núcleo Social"></div></div>
+          <div class="informacoes-detalhe">
+            <div class="caixa-informativa">
+              <h4>Descrição detalhada</h4>
+              <p>O Social organiza ações e campanhas que ajudam fora da universidade e também dentro dela. É um núcleo pensado para conectar a SAdEM com a cidade e com causas que importam.</p>
+            </div>
+            <div class="caixa-informativa">
+              <h4>Frente de atuação</h4>
+              <ul>
+                <li>Doação de sangue e cabelo</li>
+                <li>Arrecadações solidárias</li>
+                <li>Ações em escolas, ONGs e canis</li>
+                <li>Campanhas de conscientização</li>
+              </ul>
+            </div>
+            <div class="caixa-informativa">
+              <h4>Gestores atuais</h4>
+              <p class="coordenador-responsavel">Raquel e Lara</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="detalhe-nucleo" data-detalhe="mkultural" id="detalhe-mkultural" hidden>
+        <div class="detalhe-topo">
+          <div><span class="etiqueta">Integração</span><h3>MKultural</h3><p class="detalhe-linha-fina">Integração por cultura, arte e convivência.</p></div>
+          <button class="seta-proximo-nucleo" type="button" data-proximo="quack" aria-label="Ir para o próximo núcleo" aria-expanded="false">Próximo núcleo →</button>
+        </div>
+        <div class="detalhe-corpo">
+          <div class="galeria-detalhe"><div class="imagem-detalhe-principal"><img src="img/nucleos/mkultural.jpg" alt="Imagem do núcleo MKultural"></div></div>
+          <div class="informacoes-detalhe">
+            <div class="caixa-informativa">
+              <h4>Descrição detalhada</h4>
+              <p>O MKultural promove integração cultural entre os alunos da Mecatrônica. Desenho, música, teatro, escrita, jogos, cosplay e outras formas de expressão entram aqui com naturalidade.</p>
+            </div>
+            <div class="caixa-informativa">
+              <h4>Frente de atuação</h4>
+              <ul>
+                <li>Eventos culturais e temáticos</li>
+                <li>Clubes e grupos de discussão</li>
+                <li>Atividades artísticas</li>
+                <li>Integração estudantil por cultura</li>
+              </ul>
+            </div>
+            <div class="caixa-informativa">
+              <h4>Gestores atuais</h4>
+              <p class="coordenador-responsavel">Pai e Hiena</p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+</div>
+
+<div class="subaba-painel" data-painel="coordenadores" id="painel-coordenadores" role="tabpanel" aria-labelledby="tab-coordenadores" hidden>
+  <section class="container secao secao-menor">
+    <div class="titulo-secao">
+      <span class="rotulo-card">Gestão</span>
+      <h2>Coordenadores da SAdEM</h2>
+      <p>Os coordenadores sustentam a organização da secretaria e dividem as funções de liderança, representação, escrita de documentos e cuidado com os bens da SAdEM.</p>
+    </div>
+
+    <div class="grade-coordenadores">
+      <article class="coordenador-card">
+        <span class="etiqueta">Coordenadores gerais</span>
+        <h3>Primeiro coordenador geral e coordenação geral</h3>
+        <p>O primeiro coordenador geral funciona como presidente e representante da SAdEM. Ele tem as mesmas responsabilidades da coordenação geral e ajuda a conduzir as decisões da secretaria.</p>
+        <p>Os coordenadores gerais cuidam do funcionamento da SAdEM como um todo, acompanham as frentes, alinham prioridades e mantêm a secretaria andando no dia a dia.</p>
+        <ul>
+          <li>Representar a SAdEM internamente e fora dela</li>
+          <li>Acompanhar as frentes de atuação</li>
+          <li>Tomar decisões junto da gestão</li>
+          <li>Manter a organização geral da secretaria</li>
+        </ul>
+        <p class="coordenador-responsavel">Responsável: a definir</p>
+      </article>
+
+      <article class="coordenador-card">
+        <span class="etiqueta">Secretário geral</span>
+        <h3>Secretário geral</h3>
+        <p>O secretário geral ajuda os coordenadores gerais nas mesmas responsabilidades e também cuida de tarefas que pedem atenção extra com documentos e contatos.</p>
+        <ul>
+          <li>Apoiar as mesmas frentes da coordenação geral</li>
+          <li>Auxiliar na leitura e assinatura de documentos</li>
+          <li>Fazer contato com entidades externas</li>
+          <li>Ter acesso à conta bancária junto do tesoureiro</li>
+        </ul>
+        <p class="coordenador-responsavel">Responsável: a definir</p>
+      </article>
+
+      <article class="coordenador-card">
+        <span class="etiqueta">Tesoureiro</span>
+        <h3>Tesoureiro</h3>
+        <p>O tesoureiro também tem as responsabilidades de um coordenador, mas o foco principal dele é a parte financeira da SAdEM.</p>
+        <ul>
+          <li>Administrar os bens da secretaria</li>
+          <li>Cuidar da conta bancária</li>
+          <li>Organizar entradas, saídas e prestações de conta</li>
+          <li>Acompanhar os recursos usados pela SAdEM</li>
+        </ul>
+        <p class="coordenador-responsavel">Responsável: a definir</p>
+      </article>
+    </div>
+  </section>
+</div>
+
+<div class="subaba-painel" data-painel="eventos" id="painel-eventos" role="tabpanel" aria-labelledby="tab-eventos" hidden>
+  <section class="container secao secao-menor" id="eventos">
+    <div class="titulo-secao">
+      <span class="rotulo-card">Eventos</span>
+      <h2>Atividades organizadas pelos núcleos</h2>
+      <p>Os eventos abaixo são exemplos de formatos que os núcleos podem tocar ao longo do ano. A ideia é manter a página como uma vitrine simples do que cada frente costuma fazer.</p>
+    </div>
+
+    <div class="linha-tempo">
+      <article>
+        <span>Quack · Acadêmico</span>
+        <h3>Fóruns, feedbacks e mesas redondas</h3>
+        <p>Atividades voltadas à qualidade do curso, discussão de demandas acadêmicas, conversa com docentes, acompanhamento da grade e aproximação com ex-alunos.</p>
+      </article>
+      <article>
+        <span>Educk · Formação</span>
+        <h3>Aulões, minicursos e visitas técnicas</h3>
+        <p>Eventos para complementar a formação técnica dos alunos, com foco em aprendizagem prática, contato com empresas, laboratórios e temas de engenharia.</p>
+      </article>
+      <article>
+        <span>Eventos · Integração</span>
+        <h3>Recepção e convivência estudantil</h3>
+        <p>Ações de acolhimento, integração entre turmas e momentos de convivência que ajudam os alunos a se inserir melhor no curso.</p>
+      </article>
+      <article>
+        <span>Esportes · Integração</span>
+        <h3>Torneios, treinos e e-sports</h3>
+        <p>Atividades esportivas e recreativas, incluindo modalidades presenciais, campeonatos internos e eventos ligados a jogos e competição.</p>
+      </article>
+      <article>
+        <span>Social · Extensão</span>
+        <h3>Campanhas e ações sociais</h3>
+        <p>Doações, arrecadações, visitas, campanhas solidárias e demais iniciativas que conectam os estudantes com demandas da sociedade.</p>
+      </article>
+      <article>
+        <span>MKultural · Integração</span>
+        <h3>Cultura, arte e grupos temáticos</h3>
+        <p>Eventos voltados a expressão cultural, clubes, discussões, jogos, música, literatura, artes e outras formas de integração por cultura.</p>
+      </article>
+    </div>
+  </section>
+</div>
+</main>
+<footer class="rodape">
+<div class="container rodape-conteudo">
+<div class="rodape-marca">
+<img alt="Logotipo da SAdEM" class="logo-rodape" src="img/logo-sadem.png"/>
+<div>
+<strong>Secretaria Acadêmica da Engenharia Mecatrônica</strong>
+<p>Entidade estudantil vinculada à comunidade da Engenharia Mecatrônica da EESC-USP.</p>
+</div>
+</div>
+<div class="rodape-contatos">
+<p><a href="mailto:sadem@eesc.usp.br">sadem@eesc.usp.br</a></p>
+<p><a href="https://www.instagram.com/patosadem/" rel="noopener" target="_blank">@patosadem</a></p>
+<p><a href="https://eesc.usp.br/" rel="noopener" target="_blank">EESC-USP</a></p>
+</div>
+</div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
