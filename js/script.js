@@ -9,6 +9,16 @@ if (botaoMenu && menuPrincipal) {
     botaoMenu.setAttribute("aria-expanded", String(menuAberto))
     botaoMenu.textContent = menuAberto ? "Fechar" : "Menu"
   })
+
+  menuPrincipal.querySelectorAll('a[href^="#"]').forEach((link) => {
+    link.addEventListener("click", () => {
+      if (menuPrincipal.classList.contains("menu-aberto")) {
+        menuPrincipal.classList.remove("menu-aberto")
+        botaoMenu.setAttribute("aria-expanded", "false")
+        botaoMenu.textContent = "Menu"
+      }
+    })
+  })
 }
 
 function configurarAbas({ botaoSelector, painelSelector, botaoAttr, painelAttr }) {
@@ -146,4 +156,61 @@ if (formContato && retornoFormulario) {
     evento.preventDefault()
     retornoFormulario.textContent = "Formulário simulado. Para receber mensagens reais, conecte esta página a um serviço de formulário ou backend."
   })
+}
+
+const destaqueContatos = document.getElementById("destaqueContatos")
+let timerDestaqueContatos = null
+
+function animarDestaqueContatos() {
+  if (!destaqueContatos) {
+    return
+  }
+
+  clearTimeout(timerDestaqueContatos)
+  destaqueContatos.removeAttribute("data-preview")
+  void destaqueContatos.offsetWidth
+
+  setTimeout(() => {
+    destaqueContatos.setAttribute("data-preview", "")
+    timerDestaqueContatos = setTimeout(() => {
+      destaqueContatos.removeAttribute("data-preview")
+    }, 1800)
+  }, 320)
+}
+
+document.querySelectorAll('a[href="#contatos"]').forEach((link) => {
+  link.addEventListener("click", animarDestaqueContatos)
+})
+const linksSecoesUsp = document.querySelectorAll('.manual-indice a[href^="#"]')
+const secoesUsp = Array.from(linksSecoesUsp)
+  .map((link) => document.querySelector(link.getAttribute("href")))
+  .filter(Boolean)
+
+if (linksSecoesUsp.length && secoesUsp.length) {
+  const ativarLinkSecao = (id) => {
+    linksSecoesUsp.forEach((link) => {
+      const ativo = link.getAttribute("href") === "#" + id
+      link.classList.toggle("ativo", ativo)
+      if (ativo) {
+        link.setAttribute("aria-current", "true")
+      } else {
+        link.removeAttribute("aria-current")
+      }
+    })
+  }
+
+  const observadorSecoes = new IntersectionObserver(
+    (entradas) => {
+      const visiveis = entradas
+        .filter((e) => e.isIntersecting)
+        .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)
+      if (visiveis.length) {
+        ativarLinkSecao(visiveis[0].target.id)
+      }
+    },
+    { rootMargin: "-150px 0px -55% 0px", threshold: 0 }
+  )
+
+  secoesUsp.forEach((secao) => observadorSecoes.observe(secao))
+  ativarLinkSecao(secoesUsp[0].id)
 }
