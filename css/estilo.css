@@ -234,6 +234,87 @@ ol {
   width: clamp(220px, 28vw, 310px);
   height: auto;
   margin: 0 auto 24px;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.18s ease;
+}
+
+.abertura-logo.quack-ativo {
+  animation: pato-quack 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.abertura-logo.super-pato-giro {
+  animation: super-pato-360 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes pato-quack {
+  0% { transform: scale(1) rotate(0deg); }
+  25% { transform: scale(1.08, 0.92) rotate(-5deg); }
+  55% { transform: scale(0.95, 1.06) rotate(4deg); }
+  80% { transform: scale(1.02, 0.98) rotate(-2deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
+@keyframes super-pato-360 {
+  0% { transform: scale(1) rotate(0deg); }
+  45% { transform: scale(1.14) rotate(200deg); }
+  100% { transform: scale(1) rotate(360deg); }
+}
+
+/* ==========================================================================
+   Easter Eggs (Chuva de Super Patos, Toast e Modo Blueprint)
+   ========================================================================== */
+
+.pato-chuva-item {
+  position: fixed;
+  top: -80px;
+  z-index: 9999;
+  pointer-events: none;
+  user-select: none;
+  animation: chuva-super-pato var(--duracao, 2.8s) linear forwards;
+}
+
+@keyframes chuva-super-pato {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.95;
+  }
+  90% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(calc(100vh + 140px)) rotate(var(--rotacao, 360deg));
+    opacity: 0;
+  }
+}
+
+.easter-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%) translateY(20px);
+  z-index: 10000;
+  padding: 12px 22px;
+  border-radius: var(--raio-squircle);
+  corner-shape: squircle;
+  background: var(--verde-sadem);
+  color: #F4FF2B;
+  border: 2px solid #F4FF2B;
+  font-family: var(--fonte-subtitulo);
+  font-size: 1rem;
+  font-weight: 700;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.easter-toast.visivel {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
 }
 
 .abertura-conteudo {
