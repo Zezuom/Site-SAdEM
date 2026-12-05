@@ -365,36 +365,16 @@ ol {
   line-height: 1.08;
 }
 
-/* Bloco institucional lateral na abertura (sem formato de card flutuante) */
-
-.cartao-resumo {
-  justify-self: end;
-  width: min(100%, 300px);
-  padding: 20px 0;
-  text-align: center;
-  color: var(--branco-puro);
-}
-
-.cartao-resumo img {
-  width: 190px;
-  margin: 0 auto 16px;
-}
-
-.cartao-resumo h2 {
-  margin: 0 0 6px;
-  font-size: 2rem;
-  color: var(--branco-puro);
-}
-
-.cartao-resumo p {
-  margin: 0 0 14px;
-  color: var(--texto-sobre-escuro);
-  font-size: 0.95rem;
-}
-
-.cartao-resumo a {
-  color: var(--branco-puro);
-  font-weight: 700;
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 /* ==========================================================================
@@ -1351,15 +1331,6 @@ ol {
   .detalhe-corpo,
   .mapa-card {
     grid-template-columns: 1fr;
-  }
-
-  .cartao-resumo {
-    justify-self: start;
-    text-align: left;
-  }
-
-  .cartao-resumo img {
-    margin: 0 0 14px;
   }
 
   .grade-extracurriculares {

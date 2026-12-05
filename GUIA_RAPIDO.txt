@@ -1,11 +1,33 @@
-GUIA RÁPIDO DO SITE DA SADEM
+GUIA RÁPIDO DO SITE DA SAdEM
+================================
 
-1. Abra index.html no navegador para testar o site localmente.
-2. O menu principal está em todas as páginas: Início, USP, SAdEM, Rede Alumni, Iniciações Científicas e Contato.
-3. A aba USP funciona como guia institucional do campus, com mapas, curso, grade e extracurriculares.
-4. Eventos ficam dentro de nucleos.html, na subaba Eventos.
-5. Para trocar textos, edite o arquivo HTML correspondente.
-6. Para alterar cores, fontes e espaçamentos, edite css/estilo.css.
-7. Para publicar, envie a pasta para um repositório GitHub e ative GitHub Pages.
+Este site é 100% estático (HTML + CSS + JavaScript puro), sem dependências externas de build ou servidor.
 
-A aba SAdEM possui duas subabas: SAdEM e Eventos. A aba USP usa imagens externas nos cartões de extracurriculares; para deixar tudo offline, baixe as imagens autorizadas e substitua os links no arquivo usp.html por arquivos locais em img/extracurriculares/.
+1. COMO TESTAR LOCALMENTE
+   - Abra o arquivo index.html diretamente no navegador.
+   - Para testar áudios/navegação exatamente como em produção, você também pode usar a extensão "Live Server" no VS Code.
+
+2. NAVEGAÇÃO ATUAL
+   - Menu principal ativo: Início (index.html), USP (usp.html), SAdEM (nucleos.html) e Contatos (rola até o rodapé #contatos e destaca o bloco de e-mail e redes sociais).
+   - As abas "Rede Alumni" (alumni.html) e "Iniciações Científicas" (iniciacoes-cientificas.html) estão temporariamente comentadas no menu e nos atalhos da página inicial. Os arquivos continuam prontos no repositório — basta descomentar os links quando quiser reativá-las.
+
+3. ONDE EDITAR CADA COISA
+   - Página inicial: index.html
+   - Guia USP São Carlos, mapas, grade e extracurriculares: usp.html
+   - Núcleos, gestores, coordenadores e eventos: nucleos.html
+   - Cores, fontes, espaçamentos e animações: css/estilo.css
+   - Menu mobile, subabas, barra flutuante da USP, destaque de Contatos e easter-eggs: js/script.js
+   - Logos e imagens: pasta img/ (logos principais em SVG/PNG, núcleos em img/nucleos/, extracurriculares em img/extracurriculares/)
+   - Áudio do Super Pato: audio/quack.mp3
+
+4. IDENTIDADE VISUAL (css/estilo.css)
+   - Cores principais: roxo (#1f0139) e verde (#043901).
+   - Fontes (Google Fonts): Hind (títulos), Padauk (subtítulos) e Proza Libre (textos).
+   - Botões em formato squircle e links com animação de sublinhado a partir do centro.
+   - Use img/logo-sadem-branca.svg em fundos escuros e img/logo-sadem-preta.svg em fundos claros.
+
+5. COMO PUBLICAR
+   - Envie os arquivos para o repositório no GitHub.
+   - Ative o GitHub Pages apontando para a branch principal (pasta raiz /).
+
+Para documentação completa (como adicionar novos núcleos, extracurriculares, reativar abas ocultas e lista de easter-eggs), consulte o arquivo README.md.
