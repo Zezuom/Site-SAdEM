@@ -36,6 +36,7 @@ Site-SAdEM/
 │   ├── logo-sadem-preta.svg      # Logo preta com fundo transparente (para fundos claros)
 │   ├── logo-sadem-preta.png      # Versão PNG da logo preta (usada também como apple-touch-icon)
 │   ├── nucleos/                  # Logos dos 8 núcleos em .png (minúsculas)
+│   ├── usp/                      # Fotos de pontos do campus e da EESC (Área 1, Área 2, CDCC, EESC, etc.)
 │   └── extracurriculares/        # Logos padronizadas (1000x1000) das extracurriculares
 ├── favicon.ico                   # Ícone da aba do navegador
 ├── GUIA_RAPIDO.txt               # Resumo rápido de edição e publicação
@@ -69,11 +70,23 @@ Na seção `#extracurriculares` de `usp.html`:
   - **Quantidades ímpares** formam triângulo invertido com o último card centralizado abaixo dos demais.
 - **Padrão das imagens**: as imagens em `img/extracurriculares/` seguem o formato quadrado `1000x1000` (`.png`) com moldura branca sobre fundo `#f2f5f9`.
 
-### 4. Barra seletora flutuante (`usp.html`)
+### 4. Adicionar fotos de pontos da USP (`usp.html`)
+O CSS já está preparado para receber novas fotos sem quebrar a diagramação. Salve as imagens em `img/usp/` e use uma das três classes prontas em `css/estilo.css`:
+- **Foto dentro de um bloco de texto** (`.foto-ponto`, proporção `16:10`):
+  ```html
+  <figure class="foto-ponto">
+    <img src="img/usp/nome-da-foto.jpg" alt="Descrição do local" loading="lazy"/>
+    <figcaption>Legenda opcional</figcaption>
+  </figure>
+  ```
+- **Foto panorâmica de destaque de seção** (`.foto-destaque-secao`, proporção `21:9` no desktop e `16:10` no mobile): ideal logo abaixo de `.titulo-secao` (como na seção da EESC).
+- **Galeria de vários pontos** (`.galeria-pontos`): grade de 2 colunas centralizadas (com item ímpar final centralizado automaticamente) para agrupar várias fotos com legenda.
+
+### 5. Barra seletora flutuante (`usp.html`)
 A página `usp.html` conta com a barra `.barra-flutuante-secoes`, que acompanha a leitura e destaca automaticamente a seção ativa via `IntersectionObserver` em `js/script.js`.  
 Se criar uma nova seção em `usp.html`, dê um `id` único a ela com a classe `manual-secao` e adicione o `<a href="#novo-id">` correspondente dentro de `<nav class="manual-indice">`.
 
-### 5. Contatos e Redes Sociais no rodapé
+### 6. Contatos e Redes Sociais no rodapé
 A aba **Contatos** do menu leva suavemente até o rodapé (`#contatos`) e dispara a animação de destaque `.fx-68` no bloco `#destaqueContatos` (controlada por `animarDestaqueContatos()` em `js/script.js`).  
 Os canais atuais configurados em todas as páginas são:
 - **E-mail**: `sadem@eesc.usp.br`

@@ -880,6 +880,67 @@ ol {
 }
 
 /* ==========================================================================
+   Fotos editoriais e pontos da USP (pronto para expansão futura)
+   ========================================================================== */
+
+.foto-ponto {
+  margin: 0 auto 14px;
+  width: 100%;
+  max-width: 560px;
+  overflow: hidden;
+  border-radius: var(--raio-squircle);
+  corner-shape: squircle;
+  background: var(--fundo-suave);
+}
+
+.foto-ponto img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+.foto-ponto figcaption,
+.foto-destaque-secao figcaption {
+  padding: 8px 12px;
+  font-family: var(--fonte-subtitulo);
+  font-size: 0.9rem;
+  color: var(--texto-secundario);
+  background: var(--fundo-suave);
+}
+
+.foto-destaque-secao {
+  margin: 0 auto 24px;
+  width: 100%;
+  max-width: 960px;
+  overflow: hidden;
+  border-radius: var(--raio-squircle);
+  corner-shape: squircle;
+  background: var(--fundo-suave);
+}
+
+.foto-destaque-secao img {
+  width: 100%;
+  aspect-ratio: 21 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+.galeria-pontos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 32px;
+  margin-top: 20px;
+}
+
+.galeria-pontos > :nth-child(odd):last-child {
+  grid-column: 1 / -1;
+  max-width: 560px;
+  margin-inline: auto;
+  width: 100%;
+}
+
+/* ==========================================================================
    Página USP (Índice, Mapas, Grade Curricular e Extracurriculares)
    ========================================================================== */
 
@@ -1398,8 +1459,13 @@ ol {
   .linha-tempo,
   .grade-coordenadores,
   .grade-curricular,
-  .resumos-nucleos {
+  .resumos-nucleos,
+  .galeria-pontos {
     grid-template-columns: 1fr;
+  }
+
+  .foto-destaque-secao img {
+    aspect-ratio: 16 / 10;
   }
 
   .grade-tres > *,
